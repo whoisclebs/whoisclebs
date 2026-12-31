@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 52" width="480" height="104" role="img" aria-label="WRITING">
-  <style>
-    text { font: 600 15px "Liberation Mono", Consolas, monospace; letter-spacing: 1px }
-    @media (max-width: 165px) { text { font-size: 24px } }
-  </style>
-  <rect width="240" height="52" fill="#d2b273"/>
-  <text x="16" y="26" dy=".34em" fill="#17151a">WRITING</text>
-  <path d="M211 32l12-12m-11 0h11v11" fill="none" stroke="#17151a" stroke-width="2"/>
-</svg>

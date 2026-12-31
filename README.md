@@ -42,4 +42,4 @@ I created **[Paco](https://github.com/pacolang/paco)**, a programming language t
 
 ## Get in touch
 
-For projects or speaking invitations, [email me](mailto:hello@whoisclebs.com). For technical questions, [start a discussion](https://github.com/whoisclebs/whoisclebs/discussions).
+For projects or speaking invitations, write to `hello [at] whoisclebs [dot] com`. For technical questions, [start a discussion](https://github.com/whoisclebs/whoisclebs/discussions).
